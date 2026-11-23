@@ -1,8 +1,8 @@
 # Estatuto de los Trabajadores (Texto Consolidado BOE)
-*Última comprobación automática: 2026-11-16*
+*Última comprobación automática: 2026-11-23*
 
 
-## Texto consolidado : «Última actualización, publicada el 21/10/2026»
+## Texto consolidado : «Última actualización, publicada el 18/11/2026»
 
 [Bloque 1: #preambulo]
 
@@ -259,13 +259,19 @@ f) A la percepción puntual de la remuneración pactada o legalmente establecida
 
 g) Al ejercicio individual de las acciones derivadas de su contrato de trabajo.
 
-h) A cuantos otros se deriven específicamente del contrato de trabajo.
+h) A no sufrir ningún trato desfavorable, perjuicio o represalia como consecuencia del ejercicio o reclamación de sus derechos laborales, incluida la formulación de reclamaciones ante la empresa o el ejercicio de acciones o la iniciación de procedimientos administrativos o judiciales dirigidos a exigir su cumplimiento, ya sea directamente o a través de la representación legal de las personas trabajadoras.
+
+i) A cuantos otros se deriven específicamente del contrato de trabajo.
+
+Se reordena la letra h) como i) y se añade una nueva h) en el apartado 2 por el art. 1.1 y 2 del Real Decreto-ley 39/2026, de 17 de noviembre. Ref. BOE-A-2026-24121
 
 Se modifica la letra c) del apartado 2 por el art. 127.1 del Real Decreto-ley 5/2023, de 28 de junio. Ref. BOE-A-2023-15135
 
 Se modifica la letra c) del apartado 2 por la disposición final 14.1 de la Ley 4/2023, de 28 de febrero. Ref. BOE-A-2023-5366
 
-Última actualización, publicada el 29/06/2023, en vigor a partir del 30/06/2023.
+Última actualización, publicada el 18/11/2026, en vigor a partir del 19/11/2026.
+
+Modificación publicada el 29/06/2023, en vigor a partir del 30/06/2023.
 
 Modificación publicada el 01/03/2023, en vigor a partir del 02/03/2023.
 
@@ -360,11 +366,15 @@ Posteriormente, dicha copia básica se enviará a la oficina de empleo. Cuando n
 
 Los representantes de la Administración, así como los de las organizaciones sindicales y de las asociaciones empresariales, que tengan acceso a la copia básica de los contratos en virtud de su pertenencia a los órganos de participación institucional que reglamentariamente tengan tales facultades, observarán sigilo profesional, no pudiendo utilizar dicha documentación para fines distintos de los que motivaron su conocimiento.
 
-5. Cuando la relación laboral sea de duración superior a cuatro semanas, el empresario deberá informar por escrito al trabajador, en los términos y plazos que se establezcan reglamentariamente, sobre los elementos esenciales del contrato y las principales condiciones de ejecución de la prestación laboral, siempre que tales elementos y condiciones no figuren en el contrato de trabajo formalizado por escrito.
+5. La empresa debe informar por escrito a la persona trabajadora y a su representación legal, en los términos y plazos que se establezcan reglamentariamente, sobre los elementos esenciales de su relación laboral, tanto en el momento en que esta se inicie como cuando se produzca cualquier modificación de dichos elementos, siempre que estos no figuren en el contrato de trabajo formalizado por escrito.
+
+Se modifica el apartado 5 por el art. 1.3 del Real Decreto-ley 39/2026, de 17 de noviembre. Ref. BOE-A-2026-24121
 
 Se modifica el apartado 2 por la disposición final 2 del Real Decreto-ley 24/2020, de 26 de junio. Ref. BOE-A-2020-6838
 
-Última actualización, publicada el 27/06/2020, en vigor a partir del 27/06/2020.
+Última actualización, publicada el 18/11/2026, en vigor a partir del 19/11/2026.
+
+Modificación publicada el 27/06/2020, en vigor a partir del 27/06/2020.
 
 Texto original, publicado el 24/10/2015, en vigor a partir del 13/11/2015.
 
@@ -563,10 +573,6 @@ d) Las personas trabajadoras a tiempo parcial tendrán los mismos derechos que l
 
 e) La conversión de un trabajo a tiempo completo en un trabajo parcial y viceversa tendrá siempre carácter voluntario para el trabajador y no se podrá imponer de forma unilateral o como consecuencia de una modificación sustancial de condiciones de trabajo al amparo de lo dispuesto en el artículo 41.1.a). El trabajador no podrá ser despedido ni sufrir ningún otro tipo de sanción o efecto perjudicial por el hecho de rechazar esta conversión, sin perjuicio de las medidas que, de conformidad con lo dispuesto en los artículos 51 y 52.c), puedan adoptarse por causas económicas, técnicas, organizativas o de producción.
 
-A fin de posibilitar la movilidad voluntaria en el trabajo a tiempo parcial, el empresario deberá informar a los trabajadores de la empresa sobre la existencia de puestos de trabajo vacantes, de manera que aquellos puedan formular solicitudes de conversión voluntaria de un trabajo a tiempo completo en un trabajo a tiempo parcial y viceversa, o para el incremento del tiempo de trabajo de los trabajadores a tiempo parcial, todo ello de conformidad con los procedimientos que se establezcan en convenio colectivo.
-
-Con carácter general, las solicitudes a que se refiere el párrafo anterior deberán ser tomadas en consideración, en la medida de lo posible, por el empresario. La denegación de la solicitud deberá ser notificada por el empresario al trabajador por escrito y de manera motivada.
-
 f) Los convenios colectivos establecerán medidas para facilitar el acceso efectivo de los trabajadores a tiempo parcial a la formación profesional continua, a fin de favorecer su progresión y movilidad profesionales.
 
 5. Se consideran horas complementarias las realizadas como adición a las horas ordinarias pactadas en el contrato a tiempo parcial, conforme a las siguientes reglas:
@@ -579,7 +585,7 @@ c) El pacto de horas complementarias deberá recoger el número de horas complem
 
 El número de horas complementarias pactadas no podrá exceder del treinta por ciento de las horas ordinarias de trabajo objeto del contrato. Los convenios colectivos podrán establecer otro porcentaje máximo, que, en ningún caso, podrá ser inferior al citado treinta por ciento ni exceder del sesenta por ciento de las horas ordinarias contratadas.
 
-d) El trabajador deberá conocer el día y la hora de realización de las horas complementarias pactadas con un preaviso mínimo de tres días, salvo que el convenio establezca un plazo de preaviso inferior.
+d) La persona trabajadora deberá conocer el día y la hora de realización de las horas complementarias pactadas con un preaviso mínimo de tres días, salvo que el convenio establezca un plazo de preaviso inferior. Si no se cumplen estos requisitos la persona trabajadora tendrá derecho a rechazar la tarea asignada sin que ello tenga consecuencias desfavorables. En el caso de cancelación total o parcial por parte de la empresa de la realización de dichas horas, la persona trabajadora conservará el derecho a la retribución correspondiente a las horas no realizadas.
 
 e) El pacto de horas complementarias podrá quedar sin efecto por renuncia del trabajador, mediante un preaviso de quince días, una vez cumplido un año desde su celebración, cuando concurra alguna de las siguientes circunstancias:
 
@@ -625,6 +631,8 @@ El horario de trabajo del trabajador relevista podrá completar el del trabajado
 
 En la negociación colectiva se podrán establecer medidas para impulsar la celebración de contratos de relevo.
 
+Se modifican los apartados 4.e) y 5.d) por el art. 1.4 y 5 del Real Decreto-ley 39/2026, de 17 de noviembre. Ref. BOE-A-2026-24121
+
 Se modifican los apartados 6 y 7 y se añade un apartado 8 por el art. 2 del Real Decreto-ley 11/2024, de 23 de diciembre. Ref. BOE-A-2024-26917
 
 Esta modificación entra en vigor el 1 de abril de 2025, según establece la disposición final 3 del citado Real Decreto-ley.
@@ -633,7 +641,9 @@ Se modifica el apartado 2, y con efectos de 30 de marzo de 2022 se deroga el apa
 
 Se modifica la letra d) del apartado 4 por el art. 2.4 del Real Decreto-ley 6/2019, de 1 de marzo. Ref. BOE-A-2019-3244
 
-Última actualización, publicada el 24/12/2024, en vigor a partir del 01/04/2025.
+Última actualización, publicada el 18/11/2026, en vigor a partir del 19/11/2026.
+
+Modificación publicada el 24/12/2024, en vigor a partir del 01/04/2025.
 
 Modificación publicada el 30/12/2021, en vigor a partir del 31/12/2021.
 
@@ -684,13 +694,15 @@ Subir
 
 ## Artículo 14. Periodo de prueba.
 
-1. Podrá concertarse por escrito un periodo de prueba, con sujeción a los límites de duración que, en su caso, se establezcan en los convenios colectivos. En defecto de pacto en convenio, la duración del periodo de prueba no podrá exceder de seis meses para los técnicos titulados, ni de dos meses para los demás trabajadores. En las empresas de menos de veinticinco trabajadores el periodo de prueba no podrá exceder de tres meses para los trabajadores que no sean técnicos titulados.
+1. Podrá concertarse por escrito un periodo de prueba, en los términos que, en su caso, se establezcan en los convenios colectivos. En todo caso, su duración no podrá superar los límites máximos previstos en los apartados siguientes, salvo que se justifique en el propio convenio colectivo una duración superior por la naturaleza del empleo, por el interés de la persona trabajadora o por la necesidad de evaluar su idoneidad en caso de suspensión de la relación laboral.
 
-En el supuesto de los contratos temporales de duración determinada del artículo 15 concertados por tiempo no superior a seis meses, el periodo de prueba no podrá exceder de un mes, salvo que se disponga otra cosa en convenio colectivo.
+La duración del periodo de prueba no podrá exceder de seis meses para técnicos y técnicas tituladas, ni de dos meses para las demás personas trabajadoras. En las empresas de menos de veinticinco personas trabajadoras, el periodo de prueba no podrá exceder de tres meses para las que no sean técnicas tituladas.
 
-El empresario y el trabajador están, respectivamente, obligados a realizar las experiencias que constituyan el objeto de la prueba.
+En el supuesto de contratos de trabajo de duración determinada que se concierten por un periodo igual o superior a seis meses, el periodo de prueba no podrá exceder de un mes. Para contratos de duración determinada inferiores a seis meses, el periodo de prueba se reducirá en esta misma proporción.
 
-Será nulo el pacto que establezca un periodo de prueba cuando el trabajador haya ya desempeñado las mismas funciones con anterioridad en la empresa, bajo cualquier modalidad de contratación.
+La empresa y la persona trabajadora están, respectivamente, obligadas a realizar las experiencias que constituyan el objeto de la prueba.
+
+Será nulo el pacto que establezca un periodo de prueba cuando la persona trabajadora haya ya desempeñado las mismas funciones con anterioridad en la empresa, bajo cualquier modalidad de contratación.
 
 2. Durante el periodo de prueba, la persona trabajadora tendrá los derechos y obligaciones correspondientes al puesto de trabajo que desempeñe como si fuera de plantilla, excepto los derivados de la resolución de la relación laboral, que podrá producirse a instancia de cualquiera de las partes durante su transcurso.
 
@@ -700,11 +712,15 @@ La resolución a instancia empresarial será nula en el caso de las trabajadoras
 
 Las situaciones de incapacidad temporal, nacimiento, adopción, guarda con fines de adopción, acogimiento, riesgo durante el embarazo, riesgo durante la lactancia, violencia de género, que afecten a la persona trabajadora durante el periodo de prueba, interrumpen el cómputo del mismo siempre que se produzca acuerdo entre ambas partes.
 
+Se modifica por el art. 1.6 del Real Decreto-ley 39/2026, de 17 de noviembre. Ref. BOE-A-2026-24121
+
 Se modifica el apartado 3 por la disposición final 14.3 de la Ley 4/2023, de 28 de febrero. Ref. BOE-A-2023-5366
 
 Se modifican los apartados 2 y 3 por el art. 2.5 del Real Decreto-ley 6/2019, de 1 de marzo. Ref. BOE-A-2019-3244
 
-Última actualización, publicada el 01/03/2023, en vigor a partir del 02/03/2023.
+Última actualización, publicada el 18/11/2026, en vigor a partir del 19/11/2026.
+
+Modificación publicada el 01/03/2023, en vigor a partir del 02/03/2023.
 
 Modificación publicada el 07/03/2019, en vigor a partir del 08/03/2019.
 
@@ -757,11 +773,7 @@ Asimismo, adquirirá la condición de fija la persona que ocupe un puesto de tra
 
 Cuando un determinado derecho o condición de trabajo esté atribuido en las disposiciones legales o reglamentarias y en los convenios colectivos en función de una previa antigüedad de la persona trabajadora, esta deberá computarse según los mismos criterios para todas las personas trabajadoras, cualquiera que sea su modalidad de contratación.
 
-7. La empresa deberá informar a las personas con contratos de duración determinada o temporales, incluidos los contratos formativos, sobre la existencia de puestos de trabajo vacantes, a fin de garantizarles las mismas oportunidades de acceder a puestos permanentes que las demás personas trabajadoras. Esta información podrá facilitarse mediante un anuncio público en un lugar adecuado de la empresa o centro de trabajo, o mediante otros medios previstos en la negociación colectiva, que aseguren la transmisión de la información.
-
-Dicha información será trasladada, además, a la representación legal de las personas trabajadoras.
-
-Las empresas habrán de notificar, asimismo a la representación legal de las personas trabajadoras los contratos realizados de acuerdo con las modalidades de contratación por tiempo determinado previstas en este artículo, cuando no exista obligación legal de entregar copia básica de los mismos.
+7. Las empresas habrán de notificar, asimismo a la representación legal de las personas trabajadoras los contratos realizados de acuerdo con las modalidades de contratación por tiempo determinado previstas en este artículo, cuando no exista obligación legal de entregar copia básica de los mismos.
 
 8. Los convenios colectivos podrán establecer planes de reducción de la temporalidad, así como fijar criterios generales relativos a la adecuada relación entre el volumen de la contratación de carácter temporal y la plantilla total de la empresa, criterios objetivos de conversión de los contratos de duración determinada o temporales en indefinidos, así como fijar porcentajes máximos de temporalidad y las consecuencias derivadas del incumplimiento de los mismos.
 
@@ -775,13 +787,17 @@ En todo caso, la persona trabajadora podrá solicitar, por escrito al servicio p
 
 El Servicio Público de Empleo emitirá dicho documento y lo pondrá en conocimiento de la empresa en la que la persona trabajadora preste sus servicios y de la Inspección de Trabajo y Seguridad Social, si advirtiera que se han sobrepasado los límites máximos temporales establecidos.
 
+Se modifica el apartado 7 por el art. 1.7 del Real Decreto-ley 39/2026, de 17 de noviembre. Ref. BOE-A-2026-24121
+
 Se modifica el apartado 2 por la disposición final 11 de la Ley 1/2025, de 1 de abril. Ref. BOE-A-2025-6597
 
 Se modifica por el art. 1.3 del Real Decreto-ley 32/2021, de 28 de diciembre. Ref. BOE-A-2021-21788 . Redactado conforme a la corrección de errores publicada en BOE núm. 16, de 19 de enero de 2022. Ref. BOE-A-2022-801
 
 Esta modificación entra en vigor el 30 de marzo de 2022, según establece la disposición final 8.2.b) del citado Real Decreto-ley. Véanse sus disposiciones transitorias 3, 4 y 5 en cuanto al régimen transitorio aplicable a los contratos de duración determinada. Ref. BOE-A-2021-21788
 
-Última actualización, publicada el 02/04/2025, en vigor a partir del 02/01/2025.
+Última actualización, publicada el 18/11/2026, en vigor a partir del 19/11/2026.
+
+Modificación publicada el 02/04/2025, en vigor a partir del 02/01/2025.
 
 Modificación publicada el 30/12/2021, en vigor a partir del 30/03/2022.
 
@@ -822,15 +838,17 @@ Asimismo, podrán establecer un periodo mínimo de llamamiento anual y una cuant
 
 Las personas trabajadoras fijas-discontinuas tienen derecho a que su antigüedad se calcule teniendo en cuenta toda la duración de la relación laboral y no el tiempo de servicios efectivamente prestados, con la excepción de aquellas condiciones que exijan otro tratamiento en atención a su naturaleza y siempre que responda a criterios de objetividad, proporcionalidad y transparencia.
 
-7. La empresa deberá informar a las personas fijas-discontinuas y a la representación legal de las personas trabajadoras sobre la existencia de puestos de trabajo vacantes de carácter fijo ordinario, de manera que aquellas puedan formular solicitudes de conversión voluntaria, de conformidad con los procedimientos que establezca el convenio colectivo sectorial o, en su defecto, el acuerdo de empresa.
+7. Las personas trabajadoras fijas-discontinuas tendrán la consideración de colectivo prioritario para el acceso a las iniciativas de formación del sistema de formación profesional para el empleo en el ámbito laboral durante los periodos de inactividad.
 
-8. Las personas trabajadoras fijas-discontinuas tendrán la consideración de colectivo prioritario para el acceso a las iniciativas de formación del sistema de formación profesional para el empleo en el ámbito laboral durante los periodos de inactividad.
+Se suprime el apartado 7 y se renumera el 8 como 7 por el art. 1.8 del Real Decreto-ley 39/2026, de 17 de noviembre. Ref. BOE-A-2026-24121
 
 Se modifica por el art. 1.4 del Real Decreto-ley 32/2021, de 28 de diciembre. Ref. BOE-A-2021-21788 . Redactado conforme a la corrección de errores publicada en BOE núm. 16, de 19 de enero de 2022. Ref. BOE-A-2022-801
 
 Esta modificación entra en vigor el 30 de marzo de 2022, según establece la disposición final 8.2.c) del citado Real Decreto-ley.
 
-Última actualización, publicada el 30/12/2021, en vigor a partir del 30/03/2022.
+Última actualización, publicada el 18/11/2026, en vigor a partir del 19/11/2026.
+
+Modificación publicada el 30/12/2021, en vigor a partir del 30/03/2022.
 
 Texto original, publicado el 24/10/2015, en vigor a partir del 13/11/2015.
 
@@ -850,7 +868,7 @@ Subir
 
 1. Se entenderán nulos y sin efecto los preceptos reglamentarios, las cláusulas de los convenios colectivos, los pactos individuales y las decisiones unilaterales del empresario que den lugar en el empleo, así como en materia de retribuciones, jornada y demás condiciones de trabajo, a situaciones de discriminación directa o indirecta desfavorables por razón de edad o discapacidad o a situaciones de discriminación directa o indirecta por razón de sexo, origen, incluido el racial o étnico, estado civil, condición social, religión o convicciones, ideas políticas, orientación e identidad sexual, expresión de género, características sexuales, adhesión o no a sindicatos y a sus acuerdos, vínculos de parentesco con personas pertenecientes a o relacionadas con la empresa y lengua dentro del Estado español.
 
-Serán igualmente nulas las órdenes de discriminar y las decisiones del empresario que supongan un trato desfavorable de los trabajadores como reacción ante una reclamación efectuada en la empresa o ante una acción administrativa o judicial destinada a exigir el cumplimiento del principio de igualdad de trato y no discriminación.
+Serán igualmente nulas las órdenes de discriminar y las decisiones adoptadas por la empresa que supongan un trato desfavorable para las personas trabajadoras como consecuencia de una reclamación formulada ante la empresa o del ejercicio de una acción administrativa o judicial dirigida a exigir el cumplimiento de sus derechos laborales.
 
 El incumplimiento de la obligación de tomar medidas de protección frente a la discriminación y la violencia dirigida a las personas LGTBI a que se refiere el artículo 62.3 de la Ley para la igualdad real y efectiva de las personas trans y para la garantía de los derechos de las personas LGTBI dará lugar a la asunción de responsabilidad de las personas empleadoras en los términos del artículo 62.2 de la misma norma.
 
@@ -868,9 +886,13 @@ Asimismo, la negociación colectiva podrá establecer este tipo de medidas en la
 
 5. El establecimiento de planes de igualdad en las empresas se ajustará a lo dispuesto en esta ley y en la Ley Orgánica 3/2007, de 22 de marzo , para la igualdad efectiva de mujeres y hombres.
 
+Se modifica el apartado 1 por el art. 1.9 del Real Decreto-ley 39/2026, de 17 de noviembre. Ref. BOE-A-2026-24121
+
 Se modifica el apartado 1 por la disposición final 14.4 de la Ley 4/2023, de 28 de febrero. Ref. BOE-A-2023-5366
 
-Última actualización, publicada el 01/03/2023, en vigor a partir del 02/03/2023.
+Última actualización, publicada el 18/11/2026, en vigor a partir del 19/11/2026.
+
+Modificación publicada el 01/03/2023, en vigor a partir del 02/03/2023.
 
 Texto original, publicado el 24/10/2015, en vigor a partir del 13/11/2015.
 
@@ -937,7 +959,7 @@ Subir
 
 ## Artículo 21. Pacto de no concurrencia y de permanencia en la empresa.
 
-1. No podrá efectuarse la prestación laboral de un trabajador para diversos empresarios cuando se estime concurrencia desleal o cuando se pacte la plena dedicación mediante compensación económica expresa, en los términos que al efecto se convengan.
+1. La empresa no podrá prohibir ni limitar la prestación de servicios para otras empresas por parte de las personas trabajadoras, sin que en ningún caso puedan sufrir un trato desfavorable por dicha situación. Solo cabrán restricciones por incompatibilidad basadas en causas objetivas, como la salud y la seguridad, la protección de la confidencialidad empresarial, la integridad del servicio público y la prevención de conflictos de intereses. Lo anterior se entenderá sin perjuicio de un pacto de plena dedicación mediante compensación económica.
 
 2. El pacto de no competencia para después de extinguido el contrato de trabajo, que no podrá tener una duración superior a dos años para los técnicos y de seis meses para los demás trabajadores, solo será válido si concurren los requisitos siguientes:
 
@@ -949,16 +971,49 @@ b) Que se satisfaga al trabajador una compensación económica adecuada.
 
 4. Cuando el trabajador haya recibido una especialización profesional con cargo al empresario para poner en marcha proyectos determinados o realizar un trabajo específico, podrá pactarse entre ambos la permanencia en dicha empresa durante cierto tiempo. El acuerdo no será de duración superior a dos años y se formalizará siempre por escrito. Si el trabajador abandona el trabajo antes del plazo, el empresario tendrá derecho a una indemnización de daños y perjuicios.
 
+Se modifica el apartado 1 por el art. 1.10 del Real Decreto-ley 39/2026, de 17 de noviembre. Ref. BOE-A-2026-24121
+
+Última actualización, publicada el 18/11/2026, en vigor a partir del 19/11/2026.
+
+Texto original, publicado el 24/10/2015, en vigor a partir del 13/11/2015.
+
 Subir
 
-[Bloque 37: #s3-2]
+[Bloque 37: #a2-3]
+
+
+## Artículo 21 bis. Transición a otra forma de empleo.
+
+1. Las personas trabajadoras podrán solicitar a su empresa la transición a puestos de trabajo vacantes en cualquiera de los siguientes casos:
+
+a) Cuando impliquen la conversión voluntaria de un contrato a tiempo completo en un contrato a tiempo parcial y viceversa, o el incremento del tiempo de trabajo de los trabajadores a tiempo parcial.
+
+b) Cuando impliquen la conversión de contratos de duración determinada o temporales, incluidos los contratos formativos, a contratos de trabajo con carácter indefinido, incluidos los fijos-discontinuos.
+
+c) Cuando impliquen la conversión de contratos de trabajo fijo-discontinuos a contratos indefinidos de carácter ordinario.
+
+d) En cualquier otro supuesto en el que el cambio de contrato o de puesto de trabajo permita acceder a condiciones de mayor previsibilidad, duración o estabilidad en el empleo, siempre que la persona trabajadora cuente con una antigüedad mínima de seis meses en la empresa.
+
+2. La empresa deberá tomar en consideración y dar respuesta a cualquiera de las solicitudes referidas en el apartado anterior de manera motivada y por escrito, en el plazo establecido máximo de un mes con carácter general o de tres meses en el caso de empresas cuyas plantillas no superen las diez personas trabajadoras.
+
+3. La empresa deberá informar a las personas trabajadoras y a su representación legal de los puestos de trabajo vacantes previstos en el apartado 1, mediante cualquier medio que asegure la recepción de la información.
+
+4. Los convenios colectivos o, en su defecto, los acuerdos de empresa podrán establecer procedimientos específicos para la presentación de las solicitudes de conversión y la facilitación de la información previstas en este artículo, que deberán respetar, en todo caso, los límites establecidos en los apartados anteriores.
+
+Se añade por el art. 1.11 del Real Decreto-ley 39/2026, de 17 de noviembre. Ref. BOE-A-2026-24121
+
+Texto añadido, publicado el 18/11/2026, en vigor a partir del 19/11/2026.
+
+Subir
+
+[Bloque 38: #s3-2]
 
 
 ## Sección 3.ª Clasificación profesional y promoción en el trabajo
 
 Subir
 
-[Bloque 38: #a22]
+[Bloque 39: #a22]
 
 
 ## Artículo 22. Sistema de clasificación profesional.
@@ -979,7 +1034,7 @@ Texto original, publicado el 24/10/2015, en vigor a partir del 13/11/2015.
 
 Subir
 
-[Bloque 39: #a23]
+[Bloque 40: #a23]
 
 
 ## Artículo 23. Promoción y formación profesional en el trabajo.
@@ -1010,7 +1065,7 @@ Texto original, publicado el 24/10/2015, en vigor a partir del 13/11/2015.
 
 Subir
 
-[Bloque 40: #a24]
+[Bloque 41: #a24]
 
 
 ## Artículo 24. Ascensos.
@@ -1023,7 +1078,7 @@ En todo caso los ascensos se producirán teniendo en cuenta la formación, méri
 
 Subir
 
-[Bloque 41: #a25]
+[Bloque 42: #a25]
 
 
 ## Artículo 25. Promoción económica.
@@ -1034,14 +1089,14 @@ Subir
 
 Subir
 
-[Bloque 42: #s4-2]
+[Bloque 43: #s4-2]
 
 
 ## Sección 4.ª Salarios y garantías salariales
 
 Subir
 
-[Bloque 43: #a26]
+[Bloque 44: #a26]
 
 
 ## Artículo 26. Del salario.
@@ -1060,7 +1115,7 @@ En ningún caso, incluidas las relaciones laborales de carácter especial a que 
 
 Subir
 
-[Bloque 44: #a27]
+[Bloque 45: #a27]
 
 
 ## Artículo 27. Salario mínimo interprofesional.
@@ -1089,30 +1144,38 @@ Texto original, publicado el 24/10/2015, en vigor a partir del 13/11/2015.
 
 Subir
 
-[Bloque 45: #a28]
+[Bloque 46: #a28]
 
 
 ## Artículo 28. Igualdad de remuneración por razón de sexo.
 
-1. El empresario está obligado a pagar por la prestación de un trabajo de igual valor la misma retribución, satisfecha directa o indirectamente, y cualquiera que sea la naturaleza de la misma, salarial o extrasalarial, sin que pueda producirse discriminación alguna por razón de sexo en ninguno de los elementos o condiciones de aquella.
-
-Un trabajo tendrá igual valor que otro cuando la naturaleza de las funciones o tareas efectivamente encomendadas, las condiciones educativas, profesionales o de formación exigidas para su ejercicio, los factores estrictamente relacionados con su desempeño y las condiciones laborales en las que dichas actividades se llevan a cabo en realidad sean equivalentes.
+1. El empresario está obligado a pagar por la prestación de un mismo trabajo o de un trabajo de igual valor la misma retribución, satisfecha directa o indirectamente, y cualquiera que sea la naturaleza de la misma, salarial o extrasalarial, sin que pueda producirse discriminación alguna por razón de sexo en ninguno de los elementos o condiciones de aquella. Un trabajo tendrá igual valor que otro cuando la naturaleza de las funciones o tareas efectivamente encomendadas, las condiciones educativas, profesionales o de formación exigidas para su ejercicio, los factores estrictamente relacionados con su desempeño y las condiciones laborales en las que dichas actividades se llevan a cabo en realidad sean equivalentes.
 
 2. El empresario está obligado a llevar un registro con los valores medios de los salarios, los complementos salariales y las percepciones extrasalariales de su plantilla, desagregados por sexo y distribuidos por grupos profesionales, categorías profesionales o puestos de trabajo iguales o de igual valor.
 
-Las personas trabajadoras tienen derecho a acceder, a través de la representación legal de los trabajadores en la empresa, al registro salarial de su empresa.
+Las personas trabajadoras tienen derecho a acceder, a través de la representación legal de los trabajadores en la empresa, al registro salarial de la misma.
 
-3. Cuando en una empresa con al menos cincuenta trabajadores, el promedio de las retribuciones a los trabajadores de un sexo sea superior a los del otro en un veinticinco por ciento o más, tomando el conjunto de la masa salarial o la media de las percepciones satisfechas, el empresario deberá incluir en el Registro salarial una justificación de que dicha diferencia responde a motivos no relacionados con el sexo de las personas trabajadoras.
+La posibilidad de que la información facilitada pueda permitir identificar, directa o indirectamente, la retribución individual de una persona trabajadora no impedirá el derecho de información reconocido a la representación legal de las personas trabajadoras, sin perjuicio de las obligaciones de confidencialidad y de las demás garantías previstas en la normativa de protección de datos personales.
+
+3. Cuando en una empresa con al menos cincuenta personas trabajadoras, el promedio de las retribuciones de las personas de un sexo sea superior al promedio de las del otro en un veinticinco por ciento o más, tomando el conjunto de la masa salarial o la media de las percepciones satisfechas, el empresario deberá incluir en el Registro salarial una justificación de que dicha diferencia responde a motivos no relacionados con el sexo de las personas trabajadoras. En empresas de cien o más personas trabajadoras la citada justificación deberá incluirse en el Registro cuando la diferencia entre promedios de uno u otro sexo sea de, al menos, el cinco por ciento.
+
+4. Las personas trabajadoras tendrán derecho a comunicar o revelar información sobre su propia retribución a efectos del cumplimiento del principio de igualdad de retribución por un mismo trabajo o un trabajo de igual valor.
+
+Se entenderán nulas y sin efectos todas las cláusulas contractuales que impidan a las personas trabajadoras la divulgación de información sobre su retribución.
+
+Se modifica por el art. 1.12 del Real Decreto-ley 39/2026, de 17 de noviembre. Ref. BOE-A-2026-24121
 
 Se modifica por el art. 2.7 del Real Decreto-ley 6/2019, de 1 de marzo. Ref. BOE-A-2019-3244
 
-Última actualización, publicada el 07/03/2019, en vigor a partir del 08/03/2019.
+Última actualización, publicada el 18/11/2026, en vigor a partir del 19/11/2026.
+
+Modificación publicada el 07/03/2019, en vigor a partir del 08/03/2019.
 
 Texto original, publicado el 24/10/2015, en vigor a partir del 13/11/2015.
 
 Subir
 
-[Bloque 46: #a29]
+[Bloque 47: #a29]
 
 
 ## Artículo 29. Liquidación y pago.
@@ -1135,7 +1198,7 @@ El trabajador y sus representantes legales pueden pedir en cualquier momento com
 
 Subir
 
-[Bloque 47: #a30]
+[Bloque 48: #a30]
 
 
 ## Artículo 30. Imposibilidad de la prestación.
@@ -1144,7 +1207,7 @@ Si el trabajador no pudiera prestar sus servicios una vez vigente el contrato po
 
 Subir
 
-[Bloque 48: #a31]
+[Bloque 49: #a31]
 
 
 ## Artículo 31. Gratificaciones extraordinarias.
@@ -1155,7 +1218,7 @@ No obstante, podrá acordarse en convenio colectivo que las gratificaciones extr
 
 Subir
 
-[Bloque 49: #a32]
+[Bloque 50: #a32]
 
 
 ## Artículo 32. Garantías del salario.
@@ -1172,7 +1235,7 @@ Subir
 
 Subir
 
-[Bloque 50: #a33]
+[Bloque 51: #a33]
 
 
 ## Artículo 33. El Fondo de Garantía Salarial.
@@ -1245,14 +1308,14 @@ Texto original, publicado el 24/10/2015, en vigor a partir del 13/11/2015.
 
 Subir
 
-[Bloque 51: #s5]
+[Bloque 52: #s5]
 
 
 ## Sección 5.ª Tiempo de trabajo
 
 Subir
 
-[Bloque 52: #a34]
+[Bloque 53: #a34]
 
 
 ## Artículo 34. Jornada.
@@ -1323,7 +1386,7 @@ Texto original, publicado el 24/10/2015, en vigor a partir del 13/11/2015.
 
 Subir
 
-[Bloque 53: #a35]
+[Bloque 54: #a35]
 
 
 ## Artículo 35. Horas extraordinarias.
@@ -1344,7 +1407,7 @@ El Gobierno podrá suprimir o reducir el número máximo de horas extraordinaria
 
 Subir
 
-[Bloque 54: #a36]
+[Bloque 55: #a36]
 
 
 ## Artículo 36. Trabajo nocturno, trabajo a turnos y ritmo de trabajo.
@@ -1373,7 +1436,7 @@ El empresario deberá garantizar que los trabajadores nocturnos que ocupe dispon
 
 Subir
 
-[Bloque 55: #a37]
+[Bloque 56: #a37]
 
 
 ## Artículo 37. Descanso semanal, fiestas y permisos.
@@ -1536,7 +1599,7 @@ Texto original, publicado el 24/10/2015, en vigor a partir del 13/11/2015.
 
 Subir
 
-[Bloque 56: #a38]
+[Bloque 57: #a38]
 
 
 ## Artículo 38. Vacaciones anuales.
@@ -1555,7 +1618,7 @@ En el supuesto de que el periodo de vacaciones coincida con una incapacidad temp
 
 Subir
 
-[Bloque 57: #ciii]
+[Bloque 58: #ciii]
 
 
 ## CAPÍTULO III
@@ -1565,14 +1628,14 @@ Subir
 
 Subir
 
-[Bloque 58: #s1-3]
+[Bloque 59: #s1-3]
 
 
 ## Sección 1.ª Movilidad funcional y geográfica
 
 Subir
 
-[Bloque 59: #a39]
+[Bloque 60: #a39]
 
 
 ## Artículo 39. Movilidad funcional.
@@ -1589,7 +1652,7 @@ En el caso de encomienda de funciones superiores a las del grupo profesional por
 
 Subir
 
-[Bloque 60: #a40]
+[Bloque 61: #a40]
 
 
 ## Artículo 40. Movilidad geográfica.
@@ -1670,7 +1733,7 @@ Texto original, publicado el 24/10/2015, en vigor a partir del 13/11/2015.
 
 Subir
 
-[Bloque 61: #a41]
+[Bloque 62: #a41]
 
 
 ## Artículo 41. Modificaciones sustanciales de condiciones de trabajo.
@@ -1757,14 +1820,14 @@ Contra las decisiones a que se refiere el presente apartado se podrá reclamar e
 
 Subir
 
-[Bloque 62: #s2-3]
+[Bloque 63: #s2-3]
 
 
 ## Sección 2.ª Garantías por cambio de empresario
 
 Subir
 
-[Bloque 63: #a42]
+[Bloque 64: #a42]
 
 
 ## Artículo 42. Subcontratación de obras y servicios.
@@ -1815,7 +1878,7 @@ Texto original, publicado el 24/10/2015, en vigor a partir del 13/11/2015.
 
 Subir
 
-[Bloque 64: #a43]
+[Bloque 65: #a43]
 
 
 ## Artículo 43. Cesión de trabajadores.
@@ -1830,7 +1893,7 @@ Subir
 
 Subir
 
-[Bloque 65: #a44]
+[Bloque 66: #a44]
 
 
 ## Artículo 44. La sucesión de empresa.
@@ -1871,14 +1934,14 @@ En los supuestos de fusión y escisión de sociedades, el cedente y el cesionari
 
 Subir
 
-[Bloque 66: #s3-3]
+[Bloque 67: #s3-3]
 
 
 ## Sección 3.ª Suspensión del contrato
 
 Subir
 
-[Bloque 67: #a45]
+[Bloque 68: #a45]
 
 
 ## Artículo 45. Causas y efectos de la suspensión.
@@ -1941,7 +2004,7 @@ Texto original, publicado el 24/10/2015, en vigor a partir del 13/11/2015.
 
 Subir
 
-[Bloque 68: #a46]
+[Bloque 69: #a46]
 
 
 ## Artículo 46. Excedencias.
@@ -1980,7 +2043,7 @@ Texto original, publicado el 24/10/2015, en vigor a partir del 13/11/2015.
 
 Subir
 
-[Bloque 69: #a47]
+[Bloque 70: #a47]
 
 
 ## Artículo 47. Reducción de jornada o suspensión del contrato por causas económicas, técnicas, organizativas o de producción o derivadas de fuerza mayor.
@@ -2091,7 +2154,7 @@ Texto original, publicado el 24/10/2015, en vigor a partir del 13/11/2015.
 
 Subir
 
-[Bloque 70: #a4-2]
+[Bloque 71: #a4-2]
 
 
 ## Artículo 47 bis. Mecanismo RED de Flexibilidad y Estabilización del Empleo.
@@ -2146,7 +2209,7 @@ Texto añadido, publicado el 30/12/2021, en vigor a partir del 31/12/2021.
 
 Subir
 
-[Bloque 71: #a48]
+[Bloque 72: #a48]
 
 
 ## Artículo 48. Suspensión con reserva de puesto de trabajo.
@@ -2253,7 +2316,7 @@ Texto original, publicado el 24/10/2015, en vigor a partir del 13/11/2015.
 
 Subir
 
-[Bloque 72: #a4-3]
+[Bloque 73: #a4-3]
 
 
 ## Artículo 48 bis.
@@ -2274,14 +2337,14 @@ Texto añadido, publicado el 29/06/2023, en vigor a partir del 30/06/2023.
 
 Subir
 
-[Bloque 73: #s4-3]
+[Bloque 74: #s4-3]
 
 
 ## Sección 4.ª Extinción del contrato
 
 Subir
 
-[Bloque 74: #a49]
+[Bloque 75: #a49]
 
 
 ## Artículo 49. Extinción del contrato.
@@ -2368,7 +2431,7 @@ Texto original, publicado el 24/10/2015, en vigor a partir del 13/11/2015.
 
 Subir
 
-[Bloque 75: #a50]
+[Bloque 76: #a50]
 
 
 ## Artículo 50. Extinción por voluntad del trabajador.
@@ -2393,7 +2456,7 @@ Texto original, publicado el 24/10/2015, en vigor a partir del 13/11/2015.
 
 Subir
 
-[Bloque 76: #a51]
+[Bloque 77: #a51]
 
 
 ## Artículo 51. Despido colectivo.
@@ -2496,7 +2559,7 @@ Texto original, publicado el 24/10/2015, en vigor a partir del 13/11/2015.
 
 Subir
 
-[Bloque 77: #a52]
+[Bloque 78: #a52]
 
 
 ## Artículo 52. Extinción del contrato por causas objetivas.
@@ -2531,7 +2594,7 @@ Texto original, publicado el 24/10/2015, en vigor a partir del 13/11/2015.
 
 Subir
 
-[Bloque 78: #a53]
+[Bloque 79: #a53]
 
 
 ## Artículo 53. Forma y efectos de la extinción por causas objetivas.
@@ -2600,7 +2663,7 @@ Texto original, publicado el 24/10/2015, en vigor a partir del 13/11/2015.
 
 Subir
 
-[Bloque 79: #a54]
+[Bloque 80: #a54]
 
 
 ## Artículo 54. Despido disciplinario.
@@ -2625,7 +2688,7 @@ g) El acoso por razón de origen racial o étnico, religión o convicciones, dis
 
 Subir
 
-[Bloque 80: #a55]
+[Bloque 81: #a55]
 
 
 ## Artículo 55. Forma y efectos del despido disciplinario.
@@ -2688,7 +2751,7 @@ Texto original, publicado el 24/10/2015, en vigor a partir del 13/11/2015.
 
 Subir
 
-[Bloque 81: #a56]
+[Bloque 82: #a56]
 
 
 ## Artículo 56. Despido improcedente.
@@ -2707,14 +2770,14 @@ En los casos de despido en que, con arreglo a este apartado, sean por cuenta del
 
 Subir
 
-[Bloque 82: #s5-2]
+[Bloque 83: #s5-2]
 
 
 ## Sección 5.ª Procedimiento concursal
 
 Subir
 
-[Bloque 83: #a57]
+[Bloque 84: #a57]
 
 
 ## Artículo 57. Procedimiento concursal.
@@ -2723,7 +2786,7 @@ En caso de concurso, a los supuestos de modificación, suspensión y extinción 
 
 Subir
 
-[Bloque 84: #civ]
+[Bloque 85: #civ]
 
 
 ## CAPÍTULO IV
@@ -2733,7 +2796,7 @@ Subir
 
 Subir
 
-[Bloque 85: #a58]
+[Bloque 86: #a58]
 
 
 ## Artículo 58. Faltas y sanciones de los trabajadores.
@@ -2746,7 +2809,7 @@ Subir
 
 Subir
 
-[Bloque 86: #cv]
+[Bloque 87: #cv]
 
 
 ## CAPÍTULO V
@@ -2756,14 +2819,14 @@ Subir
 
 Subir
 
-[Bloque 87: #s1-4]
+[Bloque 88: #s1-4]
 
 
 ## Sección 1.ª Prescripción de acciones derivadas del contrato
 
 Subir
 
-[Bloque 88: #a59]
+[Bloque 89: #a59]
 
 
 ## Artículo 59. Prescripción y caducidad.
@@ -2778,22 +2841,30 @@ b) El día en que termine la prestación de servicios continuados, cuando se hay
 
 2. Si la acción se ejercita para exigir percepciones económicas o para el cumplimiento de obligaciones de tracto único, que no puedan tener lugar después de extinguido el contrato, el plazo de un año se computará desde el día en que la acción pudiera ejercitarse.
 
-3. El ejercicio de la acción contra el despido o resolución de contratos temporales caducará a los veinte días siguientes de aquel en que se hubiera producido. Los días serán hábiles y el plazo de caducidad a todos los efectos.
+3. Las acciones relativas a la vulneración del derecho a la igualdad y no discriminación en materia retributiva prescribirán a los tres años contados desde el momento en que cese la situación discriminatoria.
+
+4. El ejercicio de la acción contra el despido o resolución de contratos temporales caducará a los veinte días siguientes de aquel en que se hubiera producido. Los días serán hábiles y el plazo de caducidad a todos los efectos.
 
 El plazo de caducidad quedará interrumpido por la presentación de la solicitud de conciliación ante el órgano público de mediación, arbitraje y conciliación competente.
 
-4. Lo previsto en el apartado anterior será de aplicación a las acciones contra las decisiones empresariales en materia de movilidad geográfica y modificación sustancial de condiciones de trabajo. El plazo se computará desde el día siguiente a la fecha de notificación de la decisión empresarial, tras la finalización, en su caso, del periodo de consultas.
+5. Lo previsto en el apartado anterior será de aplicación a las acciones contra las decisiones empresariales en materia de movilidad geográfica y modificación sustancial de condiciones de trabajo. El plazo se computará desde el día siguiente a la fecha de notificación de la decisión empresarial, tras la finalización, en su caso, del periodo de consultas.
+
+Se modifica por el art. 1.13 del Real Decreto-ley 39/2026, de 17 de noviembre. Ref. BOE-A-2026-24121
+
+Última actualización, publicada el 18/11/2026, en vigor a partir del 19/11/2026.
+
+Texto original, publicado el 24/10/2015, en vigor a partir del 13/11/2015.
 
 Subir
 
-[Bloque 89: #s2-4]
+[Bloque 90: #s2-4]
 
 
 ## Sección 2.ª Prescripción de las infracciones y faltas
 
 Subir
 
-[Bloque 90: #a60]
+[Bloque 91: #a60]
 
 
 ## Artículo 60. Prescripción.
@@ -2804,7 +2875,7 @@ Subir
 
 Subir
 
-[Bloque 91: #tii]
+[Bloque 92: #tii]
 
 
 ## TÍTULO II
@@ -2814,7 +2885,7 @@ Subir
 
 Subir
 
-[Bloque 92: #ci-2]
+[Bloque 93: #ci-2]
 
 
 ## CAPÍTULO I
@@ -2824,7 +2895,7 @@ Subir
 
 Subir
 
-[Bloque 93: #a61]
+[Bloque 94: #a61]
 
 
 ## Artículo 61. Participación.
@@ -2833,14 +2904,14 @@ De conformidad con lo dispuesto en el artículo 4 y sin perjuicio de otras forma
 
 Subir
 
-[Bloque 94: #s1-5]
+[Bloque 95: #s1-5]
 
 
 ## Sección 1.ª Órganos de representación
 
 Subir
 
-[Bloque 95: #a62]
+[Bloque 96: #a62]
 
 
 ## Artículo 62. Delegados de personal.
@@ -2855,7 +2926,7 @@ Los delegados de personal observarán las normas que sobre sigilo profesional es
 
 Subir
 
-[Bloque 96: #a63]
+[Bloque 97: #a63]
 
 
 ## Artículo 63. Comités de empresa.
@@ -2872,7 +2943,7 @@ Tales comités intercentros no podrán arrogarse otras funciones que las que exp
 
 Subir
 
-[Bloque 97: #a64]
+[Bloque 98: #a64]
 
 
 ## Artículo 64. Derechos de información y consulta y competencias.
@@ -2977,7 +3048,7 @@ Texto original, publicado el 24/10/2015, en vigor a partir del 13/11/2015.
 
 Subir
 
-[Bloque 98: #a65]
+[Bloque 99: #a65]
 
 
 ## Artículo 65. Capacidad y sigilo profesional.
@@ -3002,7 +3073,7 @@ Lo dispuesto en este apartado se entiende sin perjuicio de lo previsto en el tex
 
 Subir
 
-[Bloque 99: #a66]
+[Bloque 100: #a66]
 
 
 ## Artículo 66. Composición.
@@ -3027,7 +3098,7 @@ Los comités deberán reunirse cada dos meses o siempre que lo solicite un terci
 
 Subir
 
-[Bloque 100: #a67]
+[Bloque 101: #a67]
 
 
 ## Artículo 67. Promoción de elecciones y mandato electoral.
@@ -3058,7 +3129,7 @@ Solamente podrán ser revocados los delegados de personal y miembros del comité
 
 Subir
 
-[Bloque 101: #a68]
+[Bloque 102: #a68]
 
 
 ## Artículo 68. Garantías.
@@ -3089,14 +3160,14 @@ Podrá pactarse en convenio colectivo la acumulación de horas de los distintos 
 
 Subir
 
-[Bloque 102: #s2-5]
+[Bloque 103: #s2-5]
 
 
 ## Sección 2.ª Procedimiento electoral
 
 Subir
 
-[Bloque 103: #a69]
+[Bloque 104: #a69]
 
 
 ## Artículo 69. Elección.
@@ -3111,7 +3182,7 @@ Los trabajadores extranjeros podrán ser electores y elegibles cuando reúnan la
 
 Subir
 
-[Bloque 104: #a70]
+[Bloque 105: #a70]
 
 
 ## Artículo 70. Votación para delegados.
@@ -3120,7 +3191,7 @@ En la elección para delegados de personal, cada elector podrá dar su voto a un
 
 Subir
 
-[Bloque 105: #a71]
+[Bloque 106: #a71]
 
 
 ## Artículo 71. Elección para el comité de empresa.
@@ -3143,7 +3214,7 @@ c) Dentro de cada lista resultarán elegidos los candidatos por el orden en que 
 
 Subir
 
-[Bloque 106: #a72]
+[Bloque 107: #a72]
 
 
 ## Artículo 72. Representantes de quienes presten servicios en trabajos fijos-discontinuos y de trabajadores no fijos.
@@ -3158,7 +3229,7 @@ b) Los contratados por término de hasta un año se computarán según el númer
 
 Subir
 
-[Bloque 107: #a73]
+[Bloque 108: #a73]
 
 
 ## Artículo 73. Mesa electoral.
@@ -3175,7 +3246,7 @@ Subir
 
 Subir
 
-[Bloque 108: #a74]
+[Bloque 109: #a74]
 
 
 ## Artículo 74. Funciones de la mesa.
@@ -3212,7 +3283,7 @@ Entre la proclamación de candidatos y la votación mediarán al menos cinco dí
 
 Subir
 
-[Bloque 109: #a75]
+[Bloque 110: #a75]
 
 
 ## Artículo 75. Votación para delegados y comités de empresa.
@@ -3243,7 +3314,7 @@ La resolución denegatoria del registro podrá ser impugnada ante el orden juris
 
 Subir
 
-[Bloque 110: #a76]
+[Bloque 111: #a76]
 
 
 ## Artículo 76. Reclamaciones en materia electoral.
@@ -3286,7 +3357,7 @@ El laudo arbitral podrá impugnarse ante el orden jurisdiccional social a travé
 
 Subir
 
-[Bloque 111: #cii-2]
+[Bloque 112: #cii-2]
 
 
 ## CAPÍTULO II
@@ -3296,7 +3367,7 @@ Subir
 
 Subir
 
-[Bloque 112: #a77]
+[Bloque 113: #a77]
 
 
 ## Artículo 77. Las asambleas de trabajadores.
@@ -3309,7 +3380,7 @@ La asamblea podrá ser convocada por los delegados de personal, el comité de em
 
 Subir
 
-[Bloque 113: #a78]
+[Bloque 114: #a78]
 
 
 ## Artículo 78. Lugar de reunión.
@@ -3330,7 +3401,7 @@ Las reuniones informativas sobre convenios colectivos que les sean de aplicació
 
 Subir
 
-[Bloque 114: #a79]
+[Bloque 115: #a79]
 
 
 ## Artículo 79. Convocatoria.
@@ -3339,7 +3410,7 @@ La convocatoria, con expresión del orden del día propuesto por los convocantes
 
 Subir
 
-[Bloque 115: #a80]
+[Bloque 116: #a80]
 
 
 ## Artículo 80. Votaciones.
@@ -3348,7 +3419,7 @@ Cuando se someta a la asamblea por parte de los convocantes la adopción de acue
 
 Subir
 
-[Bloque 116: #a81]
+[Bloque 117: #a81]
 
 
 ## Artículo 81. Locales y tablón de anuncios.
@@ -3357,7 +3428,7 @@ En las empresas o centros de trabajo, siempre que sus características lo permit
 
 Subir
 
-[Bloque 117: #tiii]
+[Bloque 118: #tiii]
 
 
 ## TÍTULO III
@@ -3367,7 +3438,7 @@ Subir
 
 Subir
 
-[Bloque 118: #ci-3]
+[Bloque 119: #ci-3]
 
 
 ## CAPÍTULO I
@@ -3377,14 +3448,14 @@ Subir
 
 Subir
 
-[Bloque 119: #s1-6]
+[Bloque 120: #s1-6]
 
 
 ## Sección 1.ª Naturaleza y efectos de los convenios
 
 Subir
 
-[Bloque 120: #a82]
+[Bloque 121: #a82]
 
 
 ## Artículo 82. Concepto y eficacia.
@@ -3429,7 +3500,7 @@ El resultado de los procedimientos a que se refieren los párrafos anteriores qu
 
 Subir
 
-[Bloque 121: #a83]
+[Bloque 122: #a83]
 
 
 ## Artículo 83. Unidades de negociación.
@@ -3444,7 +3515,7 @@ Estas cláusulas podrán igualmente pactarse en convenios o acuerdos colectivos 
 
 Subir
 
-[Bloque 122: #a84]
+[Bloque 123: #a84]
 
 
 ## Artículo 84. Concurrencia.
@@ -3501,7 +3572,7 @@ Texto original, publicado el 24/10/2015, en vigor a partir del 13/11/2015.
 
 Subir
 
-[Bloque 123: #a85]
+[Bloque 124: #a85]
 
 
 ## Artículo 85. Contenido.
@@ -3546,7 +3617,7 @@ Texto original, publicado el 24/10/2015, en vigor a partir del 13/11/2015.
 
 Subir
 
-[Bloque 124: #a86]
+[Bloque 125: #a86]
 
 
 ## Artículo 86. Vigencia.
@@ -3579,14 +3650,14 @@ Texto original, publicado el 24/10/2015, en vigor a partir del 13/11/2015.
 
 Subir
 
-[Bloque 125: #s2-6]
+[Bloque 126: #s2-6]
 
 
 ## Sección 2.ª Legitimación
 
 Subir
 
-[Bloque 126: #a87]
+[Bloque 127: #a87]
 
 
 ## Artículo 87. Legitimación.
@@ -3623,7 +3694,7 @@ En aquellos sectores en los que no existan asociaciones empresariales que cuente
 
 Subir
 
-[Bloque 127: #a88]
+[Bloque 128: #a88]
 
 
 ## Artículo 88. Comisión negociadora.
@@ -3646,7 +3717,7 @@ En los supuestos a que se refieren los dos párrafos anteriores, el reparto de l
 
 Subir
 
-[Bloque 128: #cii-3]
+[Bloque 129: #cii-3]
 
 
 ## CAPÍTULO II
@@ -3656,14 +3727,14 @@ Subir
 
 Subir
 
-[Bloque 129: #s1-7]
+[Bloque 130: #s1-7]
 
 
 ## Sección 1.ª Tramitación, aplicación e interpretación
 
 Subir
 
-[Bloque 130: #a89]
+[Bloque 131: #a89]
 
 
 ## Artículo 89. Tramitación.
@@ -3684,7 +3755,7 @@ En los supuestos de que se produjera violencia, tanto sobre las personas como so
 
 Subir
 
-[Bloque 131: #a90]
+[Bloque 132: #a90]
 
 
 ## Artículo 90. Validez.
@@ -3705,7 +3776,7 @@ A tales efectos, podrá recabar el asesoramiento del Instituto de la Mujer y par
 
 Subir
 
-[Bloque 132: #a91]
+[Bloque 133: #a91]
 
 
 ## Artículo 91. Aplicación e interpretación del convenio colectivo.
@@ -3724,14 +3795,14 @@ Estos acuerdos y laudos serán susceptibles de impugnación por los motivos y co
 
 Subir
 
-[Bloque 133: #s2-7]
+[Bloque 134: #s2-7]
 
 
 ## Sección 2.ª Adhesión y extensión
 
 Subir
 
-[Bloque 134: #a92]
+[Bloque 135: #a92]
 
 
 ## Artículo 92. Adhesión y extensión.
@@ -3746,7 +3817,7 @@ Tendrán capacidad para iniciar el procedimiento de extensión quienes se hallen
 
 Subir
 
-[Bloque 135: #daprimera]
+[Bloque 136: #daprimera]
 
 
 ## Disposición adicional primera. Trabajo por cuenta propia.
@@ -3755,7 +3826,7 @@ El trabajo realizado por cuenta propia no estará sometido a la legislación lab
 
 Subir
 
-[Bloque 136: #dasegunda]
+[Bloque 137: #dasegunda]
 
 
 ## Disposición adicional segunda. Contratos para la formación y el aprendizaje.
@@ -3774,7 +3845,7 @@ Texto original, publicado el 24/10/2015, en vigor a partir del 13/11/2015.
 
 Subir
 
-[Bloque 137: #datercera]
+[Bloque 138: #datercera]
 
 
 ## Disposición adicional tercera. Negociación colectiva y contrato fijo de obra.
@@ -3783,7 +3854,7 @@ Lo dispuesto en el artículo 15.1.a) y 5 y en el artículo 49.1.c) se entiende s
 
 Subir
 
-[Bloque 138: #dacuaa]
+[Bloque 139: #dacuaa]
 
 
 ## Disposición adicional cuarta. Conceptos retributivos.
@@ -3792,7 +3863,7 @@ Las modificaciones introducidas por la Ley 11/1994, de 19 de mayo , por la que s
 
 Subir
 
-[Bloque 139: #daquinta]
+[Bloque 140: #daquinta]
 
 
 ## Disposición adicional quinta. Personal de alta dirección.
@@ -3801,7 +3872,7 @@ Las retribuciones del personal de alta dirección gozarán de las garantías del
 
 Subir
 
-[Bloque 140: #dasexta]
+[Bloque 141: #dasexta]
 
 
 ## Disposición adicional sexta. Representación institucional de los empresarios.
@@ -3814,7 +3885,7 @@ Las organizaciones empresariales que tengan la condición de más representativa
 
 Subir
 
-[Bloque 141: #daseptima]
+[Bloque 142: #daseptima]
 
 
 ## Disposición adicional séptima. Regulación de condiciones por rama de actividad.
@@ -3823,7 +3894,7 @@ La regulación de condiciones de trabajo por rama de actividad para los sectores
 
 Subir
 
-[Bloque 142: #daoctava]
+[Bloque 143: #daoctava]
 
 
 ## Disposición adicional octava. Código de Trabajo.
@@ -3834,7 +3905,7 @@ Asimismo se incorporarán sucesiva y periódicamente a dicho Código de Trabajo 
 
 Subir
 
-[Bloque 143: #danovena]
+[Bloque 144: #danovena]
 
 
 ## Disposición adicional novena. Comisión Consultiva Nacional de Convenios Colectivos.
@@ -3857,7 +3928,7 @@ c) La intervención en los procedimientos de solución de discrepancias en los c
 
 Subir
 
-[Bloque 144: #dadecima]
+[Bloque 145: #dadecima]
 
 
 ## Disposición adicional décima. Cláusulas de los convenios colectivos referidas al cumplimiento de la edad ordinaria de jubilación.
@@ -3894,7 +3965,7 @@ Texto original, publicado el 24/10/2015, en vigor a partir del 13/11/2015.
 
 Subir
 
-[Bloque 145: #daundecima]
+[Bloque 146: #daundecima]
 
 
 ## Disposición adicional undécima. Acreditación de la capacidad representativa de las organizaciones sindicales.
@@ -3903,7 +3974,7 @@ A los efectos de expedición de las certificaciones acreditativas de la capacida
 
 Subir
 
-[Bloque 146: #daduodecima]
+[Bloque 147: #daduodecima]
 
 
 ## Disposición adicional duodécima. Preavisos.
@@ -3912,7 +3983,7 @@ El Gobierno podrá reducir el plazo mínimo de preaviso de un mes previsto en el
 
 Subir
 
-[Bloque 147: #dadecimotercera]
+[Bloque 148: #dadecimotercera]
 
 
 ## Disposición adicional decimotercera. Solución no judicial de conflictos.
@@ -3921,7 +3992,7 @@ En el supuesto de que, aun no habiéndose pactado en el convenio colectivo aplic
 
 Subir
 
-[Bloque 148: #dadecimocuaa]
+[Bloque 149: #dadecimocuaa]
 
 
 ## Disposición adicional decimocuarta. Consideración de víctimas del terrorismo a efectos laborales.
@@ -3930,7 +4001,7 @@ Se consideran incluidas a efectos de lo dispuesto en los artículos 37.8 y 40.4 
 
 Subir
 
-[Bloque 149: #dadecimoquinta]
+[Bloque 150: #dadecimoquinta]
 
 
 ## Disposición adicional decimoquinta. Aplicación de los límites de duración del contrato por obra o servicio determinados y al encadenamiento de contratos en las Administraciones Públicas.
@@ -3951,7 +4022,7 @@ Texto original, publicado el 24/10/2015, en vigor a partir del 13/11/2015.
 
 Subir
 
-[Bloque 150: #dadecimosexta]
+[Bloque 151: #dadecimosexta]
 
 
 ## Disposición adicional decimosexta. Aplicación del despido por causas económicas, técnicas, organizativas o de producción en el sector público.
@@ -3968,7 +4039,7 @@ Texto original, publicado el 24/10/2015, en vigor a partir del 13/11/2015.
 
 Subir
 
-[Bloque 151: #dadecimoseptima]
+[Bloque 152: #dadecimoseptima]
 
 
 ## Disposición adicional decimoséptima. Suspensión del contrato de trabajo y reducción de jornada en las Administraciones Públicas.
@@ -3977,7 +4048,7 @@ Lo previsto en el artículo 47 no será de aplicación a las Administraciones P�
 
 Subir
 
-[Bloque 152: #dadecimoctava]
+[Bloque 153: #dadecimoctava]
 
 
 ## Disposición adicional decimoctava. Discrepancias en materia de conciliación.
@@ -3986,7 +4057,7 @@ Las discrepancias que surjan entre empresarios y trabajadores en relación con e
 
 Subir
 
-[Bloque 153: #dadecimonovena]
+[Bloque 154: #dadecimonovena]
 
 
 ## Disposición adicional decimonovena. Cálculo de indemnizaciones en determinados supuestos de jornada reducida.
@@ -4011,7 +4082,7 @@ Texto original, publicado el 24/10/2015, en vigor a partir del 13/11/2015.
 
 Subir
 
-[Bloque 154: #davigesima]
+[Bloque 155: #davigesima]
 
 
 ## Disposición adicional vigésima. Contratos formativos celebrados con trabajadores con discapacidad.
@@ -4030,7 +4101,7 @@ Texto original, publicado el 24/10/2015, en vigor a partir del 13/11/2015.
 
 Subir
 
-[Bloque 155: #davigesimoprimera]
+[Bloque 156: #davigesimoprimera]
 
 
 ## Disposición adicional vigesimoprimera. Sustitución de trabajadores excedentes por cuidado de familiares.
@@ -4047,7 +4118,7 @@ Texto original, publicado el 24/10/2015, en vigor a partir del 13/11/2015.
 
 Subir
 
-[Bloque 156: #da]
+[Bloque 157: #da]
 
 
 ## Disposición adicional vigesimosegunda. Permisos de nacimiento, adopción, del progenitor diferente de la madre biológica y lactancia del personal laboral al servicio de las Administraciones públicas.
@@ -4060,7 +4131,7 @@ Texto añadido, publicado el 07/03/2019, en vigor a partir del 08/03/2019.
 
 Subir
 
-[Bloque 157: #da-2]
+[Bloque 158: #da-2]
 
 
 ## Disposición adicional vigesimotercera. Presunción de laboralidad en el ámbito de las plataformas digitales de reparto.
@@ -4083,7 +4154,7 @@ Texto añadido, publicado el 12/05/2021, en vigor a partir del 12/08/2021.
 
 Subir
 
-[Bloque 158: #da-3]
+[Bloque 159: #da-3]
 
 
 ## Disposición adicional vigesimocuarta. Compromiso de reducción de la tasa de temporalidad.
@@ -4100,7 +4171,7 @@ Texto añadido, publicado el 30/12/2021, en vigor a partir del 31/12/2021.
 
 Subir
 
-[Bloque 159: #da-4]
+[Bloque 160: #da-4]
 
 
 ## Disposición adicional vigesimoquinta. Acciones formativas en los expedientes de regulación temporal de empleo regulados en los artículos 47 y 47 bis.
@@ -4119,7 +4190,7 @@ Texto añadido, publicado el 30/12/2021, en vigor a partir del 31/12/2021.
 
 Subir
 
-[Bloque 160: #da-5]
+[Bloque 161: #da-5]
 
 
 ## Disposición adicional vigesimosexta. Acceso a los datos de los expedientes de regulación temporal de empleo por la Tesorería General de la Seguridad Social, el Servicio Público de Empleo Estatal y la Inspección de Trabajo y Seguridad Social.
@@ -4132,7 +4203,7 @@ Texto añadido, publicado el 30/12/2021, en vigor a partir del 31/12/2021.
 
 Subir
 
-[Bloque 161: #da-6]
+[Bloque 162: #da-6]
 
 
 ## Disposición adicional vigesimoséptima. Régimen jurídico aplicable en los casos de contratas y subcontratas suscritas con centros especiales de empleo.
@@ -4145,7 +4216,7 @@ Texto añadido, publicado el 30/12/2021, en vigor a partir del 31/12/2021.
 
 Subir
 
-[Bloque 162: #da-7]
+[Bloque 163: #da-7]
 
 
 ## Disposición adicional vigesimoctava. Elecciones a órganos de representación en el ámbito de las personas artistas que desarrollan su actividad en las artes escénicas, audiovisuales y musicales, así como de las personas que realizan actividades técnicas o auxiliares necesarias para el desarrollo de dicha actividad.
@@ -4168,7 +4239,7 @@ Texto añadido, publicado el 20/12/2023, en vigor a partir del 21/12/2023.
 
 Subir
 
-[Bloque 163: #da-8]
+[Bloque 164: #da-8]
 
 
 ## Disposición adicional vigesimonovena.
@@ -4183,7 +4254,20 @@ Texto añadido, publicado el 02/08/2024, en vigor a partir del 22/08/2024.
 
 Subir
 
-[Bloque 164: #dtprimera]
+[Bloque 165: #da-9]
+
+
+## Disposición adicional trigésima. Transición a otras formas de empleo en el sector público.
+
+Las previsiones contenidas en el artículo 21 bis, relativas a la transición a otras formas de empleo, serán de aplicación al personal empleado público en los términos dispuestos por su normativa específica y, en especial, por lo dispuesto por la normativa en materia de incompatibilidades del personal empleado público y la reguladora del ejercicio del alto cargo.
+
+Se añade por el art. 1.14 del Real Decreto-ley 39/2026, de 17 de noviembre. Ref. BOE-A-2026-24121
+
+Texto añadido, publicado el 18/11/2026, en vigor a partir del 19/11/2026.
+
+Subir
+
+[Bloque 166: #dtprimera]
 
 
 ## Disposición transitoria primera. Contratos celebrados antes de la entrada en vigor de esta ley.
@@ -4192,7 +4276,7 @@ Continuarán siendo de aplicación a los contratos celebrados antes de la entrad
 
 Subir
 
-[Bloque 165: #dtsegunda]
+[Bloque 167: #dtsegunda]
 
 
 ## Disposición transitoria segunda. Contratos para la formación y el aprendizaje.
@@ -4209,7 +4293,7 @@ Texto original, publicado el 24/10/2015, en vigor a partir del 13/11/2015.
 
 Subir
 
-[Bloque 166: #dttercera]
+[Bloque 168: #dttercera]
 
 
 ## Disposición transitoria tercera. Contratos a tiempo parcial por jubilación parcial y de relevo y edad de jubilación.
@@ -4218,7 +4302,7 @@ A efectos de lo establecido los artículos 12.6 y 7, se tendrán en cuenta las e
 
 Subir
 
-[Bloque 167: #dtcuaa]
+[Bloque 169: #dtcuaa]
 
 
 ## Disposición transitoria cuarta. Negociación colectiva y modalidades contractuales.
@@ -4227,7 +4311,7 @@ Lo dispuesto en el artículo 15.1.a) en materia de duración máxima del contrat
 
 Subir
 
-[Bloque 168: #dtquinta]
+[Bloque 170: #dtquinta]
 
 
 ## Disposición transitoria quinta. Limitación del encadenamiento de modalidades contractuales.
@@ -4242,7 +4326,7 @@ Respecto a los contratos suscritos por el trabajador antes de 15 de junio de 200
 
 Subir
 
-[Bloque 169: #dtsexta]
+[Bloque 171: #dtsexta]
 
 
 ## Disposición transitoria sexta. Horas complementarias.
@@ -4251,7 +4335,7 @@ El régimen de horas complementarias pactado con anterioridad al 22 de diciembre
 
 Subir
 
-[Bloque 170: #dtseptima]
+[Bloque 172: #dtseptima]
 
 
 ## Disposición transitoria séptima. Duración del permiso de paternidad en los casos de nacimiento, adopción, guarda con fines de adopción o acogimiento hasta la entrada en vigor de la Ley 9/2009, de 6 de octubre .
@@ -4264,7 +4348,7 @@ De conformidad con la disposición adicional sexta de la Ley 2/2008, de 23 de di
 
 Subir
 
-[Bloque 171: #dtoctava]
+[Bloque 173: #dtoctava]
 
 
 ## Disposición transitoria octava. Indemnización por finalización de contrato temporal.
@@ -4285,7 +4369,7 @@ Doce días de salario por cada año de servicio para los contratos temporales ce
 
 Subir
 
-[Bloque 172: #dtnovena]
+[Bloque 174: #dtnovena]
 
 
 ## Disposición transitoria novena. Aplicación temporal de lo establecido en la disposición adicional décima.
@@ -4304,7 +4388,7 @@ Texto original, publicado el 24/10/2015, en vigor a partir del 13/11/2015.
 
 Subir
 
-[Bloque 173: #dtdecima]
+[Bloque 175: #dtdecima]
 
 
 ## Disposición transitoria décima. Régimen aplicable a expedientes de regulación de empleo iniciados conforme a la normativa anterior.
@@ -4315,7 +4399,7 @@ Subir
 
 Subir
 
-[Bloque 174: #dtundecima]
+[Bloque 176: #dtundecima]
 
 
 ## Disposición transitoria undécima. Indemnizaciones por despido improcedente.
@@ -4330,7 +4414,7 @@ En caso de despido disciplinario, la indemnización por despido improcedente se 
 
 Subir
 
-[Bloque 175: #dtduodecima]
+[Bloque 177: #dtduodecima]
 
 
 ## Disposición transitoria duodécima. Salarios de tramitación.
@@ -4339,7 +4423,7 @@ Lo dispuesto en el artículo 56.5 será de aplicación a los expedientes de recl
 
 Subir
 
-[Bloque 176: #dt]
+[Bloque 178: #dt]
 
 
 ## Disposición transitoria decimotercera. Aplicación paulatina del artículo 48 en la redacción por el Real Decreto-ley 6/2019, de 1 de marzo , de medidas urgentes para garantía de la igualdad de trato y de oportunidades entre mujeres y hombres en el empleo y la ocupación.
@@ -4376,7 +4460,7 @@ Texto añadido, publicado el 07/03/2019, en vigor a partir del 08/03/2019.
 
 Subir
 
-[Bloque 177: #dfprimera]
+[Bloque 179: #dfprimera]
 
 
 ## Disposición final primera. Título competencial.
@@ -4385,7 +4469,7 @@ Esta ley se dicta de acuerdo con lo establecido en el artículo 149.1.7.ª de la
 
 Subir
 
-[Bloque 178: #dfsegunda]
+[Bloque 180: #dfsegunda]
 
 
 ## Disposición final segunda. Desarrollo reglamentario.
