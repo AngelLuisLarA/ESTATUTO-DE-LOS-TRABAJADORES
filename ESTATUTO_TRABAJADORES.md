@@ -1,5 +1,5 @@
 # Estatuto de los Trabajadores (Texto Consolidado BOE)
-*Última comprobación automática: 2026-11-30*
+*Última comprobación automática: 2026-12-07*
 
 
 ## Texto consolidado : «Última actualización, publicada el 25/11/2026»
